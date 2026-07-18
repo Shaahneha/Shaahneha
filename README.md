@@ -1,13 +1,13 @@
 # hi, I'm Neha 👋
 
-GenAI & applied ML · 11+ years turning messy data into systems people actually use · Mumbai, India
+GenAI & applied ML · 11+ years turning messy data into systems people actually use 
 
-I build AI that sits next to the people doing the work, not another dashboard they have to interpret. My yardstick: does the output change what someone does in the next five minutes. Lately that means GenAI reasoning systems, RAG pipelines that don't fall over at cost, and local LLMs that don't need a hosted API bill.
+I build AI that sits next to the people doing the work, not just another dashboard they have to interpret. My yardstick: does the output change what someone does in the next five minutes. Lately that means GenAI reasoning systems, RAG pipelines that don't fall over at cost, and local LLMs that don't need a hosted API bill.
 
 ```
 while True:
     ship_something_useful()
-    make_it_cheaper()
+    optimize_for_cost_or_performance()
     explain_it_to_a_skeptical_stakeholder()
 ```
 
