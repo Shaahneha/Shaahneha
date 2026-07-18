@@ -1,47 +1,56 @@
-# Hi, I'm Neha Shaah 👋
+# hi, I'm Neha 👋
 
-**GenAI & Applied ML | AI Consulting | 11+ years turning messy industrial data into decisions people actually act on**
+GenAI & applied ML · 11+ years turning messy data into systems people actually use · Mumbai, India
 
-I build AI systems that sit next to the people doing the work — technicians on the shop floor, quality engineers, warranty analysts, claims reviewers — and make their next decision easier. My background is in engine calibration and automotive diagnostics, which I've carried into applied ML and generative AI: I care less about model architecture for its own sake and more about whether the output changes what someone does in the next five minutes.
+I build AI that sits next to the people doing the work, not another dashboard they have to interpret. My yardstick: does the output change what someone does in the next five minutes. Lately that means GenAI reasoning systems, RAG pipelines that don't fall over at cost, and local LLMs that don't need a hosted API bill.
 
-I'm currently focused on AI consulting for automotive, manufacturing, and sustainability-driven businesses — helping teams go from "we have a lot of data" to "we have a system that makes the right call, reliably, in production."
+```
+while True:
+    ship_something_useful()
+    make_it_cheaper()
+    explain_it_to_a_skeptical_stakeholder()
+```
 
----
+## what I build
 
-## What I work on
+- Reasoning systems that rank and explain, not just classify — priority engines, root-cause assistants, fault trees
+- RAG + caching architectures that hold up at production volume without a runaway LLM bill
+- Conversational analytics agents that turn "let me pull a report" into a 10-minute answer
 
-**Diagnosing failures, not just detecting them.** Modern electronic engines throw multiple simultaneous fault codes, and neither technicians nor service manuals agree on which to chase first. I designed a GenAI-based fault-prioritization system that ranks fault codes, generates failure-mode explanations, produces a consolidated checklist, and renders an interactive fault tree that eliminates impossible failure modes for the specific vehicle. In production, it cut roughly 100 technician-hours/day and lifted field productivity ~10%.
+## skills
 
-**Closing the loop between detection and prevention.** I've shipped systems across the full maturity curve — descriptive (what happened), predictive (what's likely to fail), and now prescriptive/preventive (how do we stop it recurring). That includes an LLM + RAG based anomaly detection system for warranty claims that cross-references field attachments (photos, scans, OBD/app exports) against telematics and CRM data to catch duplicate or fabricated reports — saving an estimated ₹2–3 crore annually on a single claims category, with a caching layer (Redis response + LLM caching) to keep it cost-sane at scale.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-**Making analysis a conversation, not a spreadsheet chase.** I built a Six Sigma "ask-me-anything" quality insights agent on Databricks (Genie + Unity Catalog + a custom Databricks App), unifying SAP, CRM, Salesforce, and telematics data behind one conversational and agentic interface. Hypothesis testing that used to take a quality engineer a week now takes ~10 minutes — a ~100x productivity gain for that workflow.
+**GenAI & LLMs** — prompt engineering, RAG, multi-agent systems, tool use / function calling, embeddings & vector search, LLM cost optimization, prompt injection defense, LangChain, LangGraph, CrewAI, Anthropic API, Azure OpenAI
 
-**Making GenAI cheap enough to run on every line.** For a high-frequency, cost-sensitive translation workflow (English ⇄ colloquial, code-mixed Hindi with automotive terminology preserved), I evaluated and fine-tuned local LLMs (IndicTrans-family, AI4Bharat, and Meta/Llama-family models) to avoid recurring inference costs, landing on a memory-constrained local deployment. Currently scoping the same approach across 22 Indic languages.
+**Classical & deep ML** — classification, regression, clustering, anomaly detection, time-series forecasting, XGBoost, LightGBM, CatBoost, CNNs, RNNs/LSTMs, transformers
 
-**Beyond automotive**, I've worked on topic modeling, route/logistics optimization, recommendation systems, and forecasting — including production use of AutoGluon for fast, high-quality time-series forecasting baselines.
+**NLP & vision** — named entity recognition, topic modeling, machine translation, tokenization, sentiment analysis, OCR, object detection, image segmentation, OpenCV
 
----
+**Speech & generative media** — speech-to-text, text-to-speech, Whisper, image and video generation APIs
 
-## How I think about this work
+**Databricks** — Unity Catalog (+ Volumes), Delta Lake, Delta Live Tables, Genie, Apps, AutoML, SQL Warehouses, serverless compute, MLflow
 
-- **Adoption over accuracy.** A model that's 2% more accurate and never opened by a technician loses to a checklist that's 90% accurate and used every shift.
-- **Cost discipline in GenAI.** Recurring LLM cost is a design constraint, not an afterthought — caching, local/open models, and right-sizing the model to the task are part of the architecture, not an optimization pass later.
-- **Close the loop.** Detection is a means, not an end — the goal is systems that feed back into prevention (Six Sigma / RCA workflows), not just dashboards.
-- **Talk to the field.** Every system above started with sitting next to technicians, quality engineers, or claims reviewers and watching how they actually work today.
+**Data & infra** — vector databases (Pinecone, FAISS), Neo4j, ETL pipelines, CI/CD for ML, OAuth, Playwright
 
-I write about applied GenAI, agentic systems, and responsible AI at **The AI Jigsaw** (my LinkedIn newsletter) and speak/organize sessions with the **WiMLDS Pune** community on multi-agent systems and LLM application development.
+**Responsible AI & leadership** — bias & fairness, AI governance, data privacy compliance, stakeholder storytelling, technical roadmap design, cross-functional leadership, conference speaking
 
----
+## elsewhere
 
-## Core stack
+Repos here split two ways: public ones are sanitized technique demos (RAG, local LLM inference, forecasting patterns); the rest are private architecture write-ups from real production systems, shared on request.
 
-`Python` · `PySpark` · `SQL` · `Databricks (Genie, Unity Catalog, Apps, Serverless)` · `LLM/RAG architectures` · `Redis (caching)` · `Flask / Django + OAuth` · `Local LLM deployment (Llama, IndicTrans, AI4Bharat)` · `AutoGluon` · `Classical ML (classification, ranking, anomaly detection)` · `Azure`
+I write on GenAI, agentic systems, and responsible AI, and organize sessions with WiMLDS Pune on multi-agent systems.
 
-## About this profile
-
-The repos pinned here are a mix of:
-- **Public** — generic, sanitized reference implementations (RAG pipelines, local LLM inference, forecasting patterns) I use to demo approach and technique.
-- **Private** — architecture write-ups for the flagship projects above (no proprietary data or code), kept private and available on request — useful as interview-depth reference material.
-
-📍 Mumbai, India · Open to AI consulting engagements (automotive, manufacturing, sustainability)
-🔗 [LinkedIn](https://www.linkedin.com/in/neha-shaah)
+[LinkedIn](https://www.linkedin.com/in/neha-shaah) · open to AI consulting engagements
